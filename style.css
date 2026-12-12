@@ -788,6 +788,7 @@ body {
     color: #ffffff;
     padding: 13px;
     font-size: 14px;
+    border-radius: 7px;
 }
 
 .contact-form-box .form-control:focus {
@@ -801,22 +802,35 @@ body {
     color: #687083;
 }
 
+/* WhatsApp Submit Button */
+
 .contact-submit {
     width: 100%;
     padding: 13px;
     border: none;
     border-radius: 7px;
-    background: #6c63ff;
-    color: #ffffff;
+    background: #25D366;
+    color: #080b14;
     font-weight: 600;
-    transition: 0.3s;
+    font-size: 15px;
+    transition: all 0.3s ease;
 }
 
 .contact-submit:hover {
-    background: #554be0;
+    background: #1ebe5d;
+    color: #080b14;
+    transform: translateY(-2px);
 }
 
+.contact-submit i {
+    margin-right: 7px;
+    font-size: 17px;
+}
+
+/* Mobile Responsive */
+
 @media (max-width: 576px) {
+
     .contact-section {
         padding: 75px 0;
     }
@@ -824,6 +838,11 @@ body {
     .contact-form-box {
         padding: 22px;
     }
+
+    .contact-form-box h3 {
+        font-size: 20px;
+    }
+
 }
 
 /* Footer Section */

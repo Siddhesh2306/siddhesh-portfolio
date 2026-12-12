@@ -1,5 +1,5 @@
 
-// Contact Form - Open Gmail Compose
+// WhatsApp Contact Form Integration
 
 const contactForm = document.getElementById("contactForm");
 
@@ -7,22 +7,27 @@ contactForm.addEventListener("submit", function(event) {
 
     event.preventDefault();
 
-    const name = document.getElementById("contactName").value;
-    const email = document.getElementById("contactEmail").value;
-    const subject = document.getElementById("contactSubject").value;
-    const message = document.getElementById("contactMessage").value;
+    // Get Form Values
+    const name = document.getElementById("contactName").value.trim();
+    const phone = document.getElementById("contactPhone").value.trim();
+    const message = document.getElementById("contactMessage").value.trim();
 
-    const emailBody =
+    // Your WhatsApp Number
+    const whatsappNumber = "918369376156";
+
+    // WhatsApp Message
+    const whatsappMessage =
+        `Hello Siddhesh!\n\n` +
         `Name: ${name}\n` +
-        `Email: ${email}\n\n` +
+        `Phone Number: ${phone}\n\n` +
         `Message:\n${message}`;
 
-    const gmailURL =
-        "https://mail.google.com/mail/?view=cm&fs=1" +
-        "&to=siddheshpawar3333@gmail.com" +
-        "&su=" + encodeURIComponent(subject) +
-        "&body=" + encodeURIComponent(emailBody);
+    // WhatsApp URL
+    const whatsappURL =
+        "https://wa.me/" + whatsappNumber +
+        "?text=" + encodeURIComponent(whatsappMessage);
 
-    window.open(gmailURL, "_blank");
+    // Open WhatsApp
+    window.open(whatsappURL, "_blank");
 
 });
